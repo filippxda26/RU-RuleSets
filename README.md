@@ -2,25 +2,53 @@
 
 GeoIP and GeoSite rule sets for sing-box.
 
-## Automatically refresh RU GeoIP
+## Автоматическая проверка GeoIP и GeoSite
 
-The existing build workflow imports the Russian IPv4 and IPv6 address ranges
-from https://suip.biz/?act=all-country-ip&country=RU&all on Mondays at
-03:37 UTC. It can also be started manually via Actions > Build RU sing-box
-rule sets > Run workflow.
+Каждый адрес в GeoIP должен одновременно иметь код `RU` в отчёте
+[NRO Delegated Extended](https://www.nro.net/about/rirs/statistics/) по всем
+пяти региональным интернет-регистраторам, в
+[DB-IP Country Lite](https://db-ip.com/db/lite.php) и в
+[IP2Location LITE DB1](https://www.ip2location.com/database/lite).
+Пересечение вычисляется по полным интервалам IPv4 и IPv6. Пробелы в данных и
+расхождения между источниками исключаются. Из пересечения вычитаются
+специальные диапазоны [IANA IPv4](https://www.iana.org/assignments/iana-ipv4-special-registry/iana-ipv4-special-registry.xhtml)
+и [IANA IPv6](https://www.iana.org/assignments/iana-ipv6-special-registry/iana-ipv6-special-registry.xhtml),
+multicast, адреса вне IPv6 global unicast и диапазоны с известными
+иностранными держателями. Итоговое покрытие преобразуется в CIDR без
+дубликатов и перекрытий.
 
-The updater downloads SUIP's full plain-text range list, converts it to CIDR,
-merges overlapping networks and updates geoip/ru.json. IPs newly classified
-as Russian by SUIP are added; IPs missing from its latest database are removed.
-Then geoip/ru.srs and geosite/ru.srs are rebuilt and changes are committed.
+Сборка проверяет оба JSON до компиляции и повторяет проверку по результату
+декомпиляции обоих SRS. Содержимое после декомпиляции сверяется с JSON.
+Доменные правила GeoSite сохраняются. Любые добавленные в них IP-литералы
+и адресные поля проверяются по той же политике. DNS-ответы доменных правил
+могут меняться независимо от списков IP.
 
-If the download fails, contains invalid data or lacks either IP version, the
-update stops. To prevent mass accidental deletion, at least 80% of the prior
-IPv4 AND IPv6 address space must remain covered. Run
-python3 scripts/update_geoip.py --dry-run to preview changes.
+GitHub Actions проверяет опубликованные в ветке JSON и SRS при push в
+`main` и в pull request. Плановое обновление выполняется по понедельникам
+в 03:37 UTC. Его также можно запустить в `main` через **Actions → Build RU
+sing-box rule sets → Run workflow**. Публикация запускается после успешной
+проверки скомпилированных файлов. Ошибка загрузки, неполные или устаревшие
+источники и неподтверждённые записи останавливают сборку.
 
-Note: SUIP is a geographic IP database, NOT proof of legal ownership by a
-Russian organization. The GeoSite list is unchanged by this automation.
+Локальная проверка использует Python 3.11+ и sing-box 1.14.4 в `PATH`.
+
+```bash
+python3 scripts/update_geoip.py --check
+python3 scripts/update_geoip.py --dry-run
+```
+
+Без флага скрипт пересобирает оба SRS и обновляет `geoip/ru.json`.
+Успешная проверка означает согласие выбранных источников на дату сборки.
+Регистрационные и GeoIP-данные имеют разную точность и обновляются
+независимо.
+
+Геолокация предоставлена [DB-IP](https://db-ip.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+и [IP2Location](https://www.ip2location.com/) (IP2Location LITE DB1,
+Copyright (c) 2001–2026 Hexasoft Development Sdn. Bhd.,
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
+Диапазоны из этих наборов пересечены, отфильтрованы и преобразованы в CIDR.
+Производные списки `geoip/ru.json` и `geoip/ru.srs` доступны на
+условиях CC BY-SA 4.0.
 
 ## Исключение IP-диапазонов иностранных организаций
 
@@ -28,14 +56,16 @@ Russian organization. The GeoSite list is unchanged by this automation.
 установил страну регистрации организации-держателя за пределами России.
 Постоянный список исключений — `geoip/foreign-company-exclusions.txt`;
 сведения об организациях, странах и ссылки на реестр сохранены в
-`audit/cache.json`. При каждом обновлении SUIP исключённые сети вычитаются,
-в том числе когда источник выдаёт более крупный CIDR. Отсутствие файла
-исключений останавливает обновление, а не возвращает удалённые сети.
+`audit/cache.json`. При каждом обновлении исключённые сети вычитаются
+из пересечения источников, в том числе внутри более крупного CIDR.
+Сборка также учитывает определения иностранных держателей из текущей
+схемы кеша аудита и ручных свидетельств. Отсутствие файла исключений
+останавливает обновление.
 
 Регистрационные данные не доказывают конечного бенефициара или
-фактическое местонахождение сервера. Непроверенные сети не удаляются.
-Отчёт `audit/foreign-ip.json` показывает иностранные сети, которые
-ещё остаются в активных правилах; после удаления он может быть пустым.
+фактическое местонахождение сервера. Сеть может пройти проверку по NRO и
+двум GeoIP-базам и иметь статус `unverified` в отдельном аудите
+юридического держателя.
 
 ## Проверка принадлежности доменов и IP-адресов
 
