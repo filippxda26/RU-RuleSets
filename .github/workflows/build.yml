@@ -1,77 +1,93 @@
 name: Build RU sing-box rule sets
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
-    paths:
-      - "geoip/ru.json"
-      - "geosite/ru.json"
-      - ".github/workflows/build.yml"
-      - "scripts/**"
   schedule:
     - cron: "37 3 * * 1"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: rule-sets-main
-  cancel-in-progress: true
+  group: ru-rules-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  compile:
+  verify:
+    if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Check out rules
         uses: actions/checkout@v4
         with:
-          persist-credentials: true
+          persist-credentials: false
 
-      - name: Test SUIP updater
-        shell: bash
-        run: |
-          set -euo pipefail
-          python3 -m unittest discover -s scripts -p 'test_*.py' -v
-
-      - name: Refresh Russia GeoIP from SUIP
-        shell: bash
-        run: |
-          set -euo pipefail
-          python3 scripts/update_geoip.py
+      - name: Test address policy and validation
+        run: python3 -m unittest discover -s scripts -p 'test_*.py' -v
 
       - name: Install sing-box 1.14.4
         shell: bash
         run: |
           set -euo pipefail
-          curl -fL --retry 3 --retry-delay 2 \
-            -o /tmp/sing-box.tar.gz \
+          archive="$RUNNER_TEMP/sing-box.tar.gz"
+          curl -fsSL --retry 3 --max-time 180 -o "$archive" \
             "https://github.com/SagerNet/sing-box/releases/download/v1.14.4/sing-box-1.14.4-linux-amd64.tar.gz"
-          mkdir -p /tmp/sing-box-extracted
-          tar -xzf /tmp/sing-box.tar.gz -C /tmp/sing-box-extracted
-          binary="$(find /tmp/sing-box-extracted -type f -name sing-box -print -quit)"
-          test -n "$binary"
-          sudo install -m 755 "$binary" /usr/local/bin/sing-box
+          echo "699a1b510aa4396b2176d32d1181920399ebf1e267835da6f3b598d0f7c24968  $archive" | sha256sum --check
+          tar -xzf "$archive" -C "$RUNNER_TEMP"
+          sudo install -m 755 "$RUNNER_TEMP/sing-box-1.14.4-linux-amd64/sing-box" /usr/local/bin/sing-box
           sing-box version
 
-      - name: Compile rule sets
-        shell: bash
-        run: |
-          set -euo pipefail
-          sing-box rule-set compile --output geoip/ru.srs geoip/ru.json
-          sing-box rule-set compile --output geosite/ru.srs geosite/ru.json
-          test -s geoip/ru.srs
-          test -s geosite/ru.srs
-          sing-box rule-set decompile --output /tmp/ru-geoip-check.json geoip/ru.srs
-          sing-box rule-set decompile --output /tmp/ru-geosite-check.json geosite/ru.srs
+      - name: Verify checked-in JSON and SRS
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        run: python3 scripts/update_geoip.py --check
 
-      - name: Audit owner registration data
-        shell: bash
-        run: |
-          set -euo pipefail
-          python3 scripts/audit_ownership.py --max-domains 50 --max-ips 200 --delay 0.2
+      - name: Audit registration data
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python3 scripts/audit_ownership.py --max-domains 50 --max-ips 200 --delay 0.2
 
-      - name: Publish refreshed rules
+      - name: Refresh and verify both SRS files
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          python3 scripts/update_geoip.py
+          python3 scripts/audit_ownership.py --offline
+
+      - name: Store verified output for publication
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-ru-rule-sets
+          retention-days: 1
+          if-no-files-found: error
+          path: |
+            geoip/ru.json
+            geoip/ru.srs
+            geosite/ru.srs
+            audit/cache.json
+            audit/foreign-domains.json
+            audit/unverified-domains.json
+            audit/foreign-ip.json
+            audit/unverified-ip.json
+
+  publish:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the verified revision
+        uses: actions/checkout@v4
+
+      - name: Restore verified output
+        uses: actions/download-artifact@v4
+        with:
+          name: verified-ru-rule-sets
+
+      - name: Publish verified rules
         shell: bash
         run: |
           set -euo pipefail
@@ -79,6 +95,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add geoip/ru.json geoip/ru.srs geosite/ru.srs audit/cache.json audit/foreign-domains.json audit/unverified-domains.json audit/foreign-ip.json audit/unverified-ip.json
           if ! git diff --cached --quiet; then
-            git commit -m "Refresh Russia GeoIP and compiled rules"
+            git commit -m "Refresh verified Russia GeoIP and compiled rules"
             git push origin HEAD:main
           fi
