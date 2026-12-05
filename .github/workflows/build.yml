@@ -18,8 +18,9 @@ concurrency:
 
 jobs:
   verify:
-    if: github.event_name != 'workflow_dispatch' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    env:
+      REFRESH: ${{ github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
     steps:
       - name: Check out rules
         uses: actions/checkout@v4
@@ -42,21 +43,21 @@ jobs:
           sing-box version
 
       - name: Verify checked-in JSON and SRS
-        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        if: env.REFRESH != 'true'
         run: python3 scripts/update_geoip.py --check
 
       - name: Audit registration data
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: env.REFRESH == 'true'
         run: python3 scripts/audit_ownership.py --max-domains 50 --max-ips 200 --delay 0.2
 
       - name: Refresh and verify both SRS files
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: env.REFRESH == 'true'
         run: |
           python3 scripts/update_geoip.py
           python3 scripts/audit_ownership.py --offline
 
       - name: Store verified output for publication
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: env.REFRESH == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: verified-ru-rule-sets
@@ -72,11 +73,12 @@ jobs:
             audit/foreign-ip.json
             audit/unverified-ip.json
 
-  publish:
+  prepare_refresh:
     needs: verify
     if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     permissions:
+      actions: write
       contents: write
     steps:
       - name: Check out the verified revision
@@ -87,8 +89,10 @@ jobs:
         with:
           name: verified-ru-rule-sets
 
-      - name: Publish verified rules
+      - name: Submit the refresh commit for verification
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -96,5 +100,34 @@ jobs:
           git add geoip/ru.json geoip/ru.srs geosite/ru.srs audit/cache.json audit/foreign-domains.json audit/unverified-domains.json audit/foreign-ip.json audit/unverified-ip.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh verified Russia GeoIP and compiled rules"
-            git push origin HEAD:main
+            candidate="ru-refresh/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+            git push origin "HEAD:refs/heads/${candidate}"
+            # workflow_dispatch runs even when initiated with GITHUB_TOKEN.
+            gh workflow run build.yml --repo "$GITHUB_REPOSITORY" --ref "$candidate"
           fi
+
+  publish:
+    needs: verify
+    if: github.event_name == 'workflow_dispatch' && startsWith(github.ref, 'refs/heads/ru-refresh/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the exact verified commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+
+      - name: Publish the verified commit to main
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF_NAME" =~ ^ru-refresh/[0-9]+-[0-9]+$ ]]
+          main=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
+          if [[ $(git rev-list --parents -n 1 "$GITHUB_SHA") != "$GITHUB_SHA $main" ]]; then
+            echo 'main advanced while the refresh was being verified. Run the refresh again from main.' >&2
+            exit 1
+          fi
+          git push origin "$GITHUB_SHA:refs/heads/main"
+          git push origin --delete "$GITHUB_REF_NAME"
