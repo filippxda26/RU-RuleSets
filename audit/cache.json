@@ -4585,6 +4585,408 @@
     "source": "https://rdap.identitydigital.services/rdap/domain/ixbt.market",
     "status": "unverified"
   },
+  "domain_suffix:ixbt.media": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "ixbt.media",
+    "source": "https://rdap.identitydigital.services/rdap/domain/ixbt.media",
+    "status": "unverified"
+  },
+  "domain_suffix:ixbt.pro": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "ixbt.pro",
+    "source": "https://rdap.identitydigital.services/rdap/domain/ixbt.pro",
+    "status": "unverified"
+  },
+  "domain_suffix:ixbt.shop": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "error": "HTTP 429",
+    "source": "https://rdap.gmoregistry.net/rdap/domain/ixbt.shop",
+    "status": "unverified"
+  },
+  "domain_suffix:ixbt.site": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "ixbt.site",
+    "source": "https://rdap.radix.host/rdap/domain/ixbt.site",
+    "status": "unverified"
+  },
+  "domain_suffix:ixbt.video": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "ixbt.video",
+    "source": "https://rdap.identitydigital.services/rdap/domain/ixbt.video",
+    "status": "unverified"
+  },
+  "domain_suffix:jinrieluosi.cn": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "jinrieluosi.cn",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:jivo.chat": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "jivo.chat",
+    "source": "https://rdap.identitydigital.services/rdap/domain/jivo.chat",
+    "status": "unverified"
+  },
+  "domain_suffix:jivochat.co.in": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "IN",
+    "organization": "National Internet Exchange of India",
+    "queried": "co.in",
+    "source": "https://rdap.nixiregistry.in/rdap/domain/co.in",
+    "status": "foreign"
+  },
+  "domain_suffix:jivochat.co.za": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "co.za",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:jivochat.com": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "jivochat.com",
+    "source": "https://rdap.verisign.com/com/v1/domain/jivochat.com",
+    "status": "unverified"
+  },
+  "domain_suffix:jivochat.com.br": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "com.br",
+    "source": "https://rdap.registro.br/domain/com.br",
+    "status": "unverified"
+  },
+  "domain_suffix:jivochat.com.co": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "com.co",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:jivochat.com.pe": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "com.pe",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:jivochat.com.tr": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "com.tr",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:jivochat.de": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "jivochat.de",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:jivochat.es": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "jivochat.es",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:jivochat.ng": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "error": "The read operation timed out",
+    "source": "https://rdap.nic.net.ng/domain/jivochat.ng",
+    "status": "unverified"
+  },
+  "domain_suffix:jivosite.com": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "jivosite.com",
+    "source": "https://rdap.verisign.com/com/v1/domain/jivosite.com",
+    "status": "unverified"
+  },
+  "domain_suffix:joyreactor.cc": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "joyreactor.cc",
+    "source": "https://tld-rdap.verisign.com/cc/v1/domain/joyreactor.cc",
+    "status": "unverified"
+  },
+  "domain_suffix:jump.taxi": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "jump.taxi",
+    "source": "https://rdap.identitydigital.services/rdap/domain/jump.taxi",
+    "status": "unverified"
+  },
+  "domain_suffix:justveryok.com": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "justveryok.com",
+    "source": "https://rdap.verisign.com/com/v1/domain/justveryok.com",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky-labs.com": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "kaspersky-labs.com",
+    "source": "https://rdap.verisign.com/com/v1/domain/kaspersky-labs.com",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.be": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "kaspersky.be",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.ca": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "SG",
+    "organization": "Kaspersky Lab Singapore Pte Ltd",
+    "queried": "kaspersky.ca",
+    "source": "https://rdap.ca.fury.ca/rdap/domain/kaspersky.ca",
+    "status": "foreign"
+  },
+  "domain_suffix:kaspersky.co.in": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "IN",
+    "organization": "National Internet Exchange of India",
+    "queried": "co.in",
+    "source": "https://rdap.nixiregistry.in/rdap/domain/co.in",
+    "status": "foreign"
+  },
+  "domain_suffix:kaspersky.co.jp": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "co.jp",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.co.kr": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "kaspersky.co.kr",
+    "source": "https://rdap.nic.or.kr/domain/kaspersky.co.kr",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.co.th": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "kaspersky.co.th",
+    "source": "https://rdap.thains.co.th/domain/kaspersky.co.th",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.co.uk": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "co.uk",
+    "source": "https://rdap.nominet.uk/uk/domain/co.uk",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.co.za": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "co.za",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.com": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "kaspersky.com",
+    "source": "https://rdap.verisign.com/com/v1/domain/kaspersky.com",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.com.au": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "com.au",
+    "source": "https://rdap.cctld.au/rdap/domain/com.au",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.com.br": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "com.br",
+    "source": "https://rdap.registro.br/domain/com.br",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.com.cn": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "com.cn",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.com.hk": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "com.hk",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.com.pl": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "com.pl",
+    "source": "https://rdap.dns.pl/domain/com.pl",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.com.tr": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "com.tr",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.com.tw": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "organization": "Joint Stock Company Kaspersky Lab",
+    "queried": "kaspersky.com.tw",
+    "source": "https://ccrdap.twnic.tw/tw/domain/kaspersky.com.tw",
+    "status": "russian"
+  },
+  "domain_suffix:kaspersky.com.vn": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "com.vn",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.cz": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "kaspersky.cz",
+    "source": "https://rdap.nic.cz/domain/kaspersky.cz",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.de": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "kaspersky.de",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.dk": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "kaspersky.dk",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.dz": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "kaspersky.dz",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.es": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "kaspersky.es",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.fi": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "organization": null,
+    "queried": "kaspersky.fi",
+    "source": "https://rdap.fi/rdap/rdap/domain/kaspersky.fi",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.fr": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "DE",
+    "organization": "PTS Privacy & Trustee Services GmbH",
+    "queried": "kaspersky.fr",
+    "source": "https://rdap.nic.fr/domain/kaspersky.fr",
+    "status": "foreign"
+  },
+  "domain_suffix:kaspersky.gr": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "kaspersky.gr",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.it": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "kaspersky.it",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.kz": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "kaspersky.kz",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
+  "domain_suffix:kaspersky.ma": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "queried": "kaspersky.ma",
+    "source": "IANA: no RDAP endpoint",
+    "status": "unverified"
+  },
   "ip:13.143.137.0/24": {
     "audit_version": 4,
     "checked_at": 1794619979,
@@ -11605,7 +12007,7 @@
   },
   "ip:45.10.240.0/21": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.10.240.0/21",
     "status": "unverified"
@@ -12140,7 +12542,7 @@
   },
   "ip:45.130.168.0/21": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.130.168.0/21",
     "status": "unverified"
@@ -14133,7 +14535,7 @@
   },
   "ip:45.147.144.0/21": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.147.144.0/21",
     "status": "unverified"
@@ -14434,7 +14836,7 @@
   },
   "ip:45.15.252.0/23": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.15.252.0/23",
     "status": "unverified"
@@ -14710,7 +15112,7 @@
   },
   "ip:45.152.112.0/22": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.152.112.0/22",
     "status": "unverified"
@@ -15017,7 +15419,7 @@
   },
   "ip:45.154.0.0/22": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.154.0.0/22",
     "status": "unverified"
@@ -16047,7 +16449,7 @@
   },
   "ip:45.80.64.0/21": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.80.64.0/21",
     "status": "unverified"
@@ -16475,7 +16877,7 @@
   },
   "ip:45.86.38.0/23": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.86.38.0/23",
     "status": "unverified"
@@ -16559,7 +16961,7 @@
   },
   "ip:45.87.244.0/22": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.87.244.0/22",
     "status": "unverified"
@@ -16663,7 +17065,7 @@
   },
   "ip:45.89.188.0/22": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.89.188.0/22",
     "status": "unverified"
@@ -17032,7 +17434,7 @@
   },
   "ip:45.91.64.0/22": {
     "audit_version": 4,
-    "checked_at": 1796652612,
+    "checked_at": 1797278352,
     "error": "HTTP Error 404: Not Found",
     "source": "https://rdap.db.ripe.net/ip/45.91.64.0/22",
     "status": "unverified"
@@ -26182,6 +26584,589 @@
     "source": "https://rdap.db.ripe.net/ip/77.221.192.0/19",
     "status": "russian"
   },
+  "ip:77.222.32.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-CENTER-20070404",
+    "organization": "JSC \"RU-CENTER\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR15-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.222.32.0/19",
+    "status": "russian"
+  },
+  "ip:77.222.96.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "ru",
+    "network_name_hint": "RU-INTERSVYAZ-20070412",
+    "organization": "Intersvyaz-2 JSC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-IJ7-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.222.96.0/19",
+    "status": "russian"
+  },
+  "ip:77.223.64.0/18": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/77.223.64.0/18",
+    "status": "unverified"
+  },
+  "ip:77.232.0.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-COMCOR-20061206",
+    "organization": "JSC Comcor",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CA35-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.232.0.0/19",
+    "status": "russian"
+  },
+  "ip:77.232.128.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-GOLOVINA-20061214",
+    "organization": "Viktoriya Alekseevna Golovina",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-VAG4-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.232.128.0/21",
+    "status": "russian"
+  },
+  "ip:77.232.136.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "TW-VDS",
+    "organization": "JSC \"TIMEWEB\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TL188-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.232.136.0/22",
+    "status": "russian"
+  },
+  "ip:77.232.144.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-GOLOVINA-20061214",
+    "organization": "Viktoriya Alekseevna Golovina",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-VAG4-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.232.144.0/20",
+    "status": "russian"
+  },
+  "ip:77.232.160.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-ELLCOM-20120709",
+    "organization": "JSC Elektrosvyaz",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LE7-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.232.160.0/21",
+    "status": "russian"
+  },
+  "ip:77.232.184.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-LIGHTPORT-20120709",
+    "organization": "LightPort Ltd",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LL125-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.232.184.0/21",
+    "status": "russian"
+  },
+  "ip:77.232.32.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/77.232.32.0/20",
+    "status": "unverified"
+  },
+  "ip:77.232.48.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-EUTRU-20081205",
+    "organization": "JSC \"Evrasia Telecom Ru\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CETR1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.232.48.0/23",
+    "status": "russian"
+  },
+  "ip:77.232.56.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "SEVEREN-B2B-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/77.232.56.0/21",
+    "status": "unverified"
+  },
+  "ip:77.233.0.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-YUG-LINK-20061219",
+    "organization": "\"Yug-Link\" Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SA456-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.233.0.0/19",
+    "status": "russian"
+  },
+  "ip:77.233.160.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGAFON-20061222",
+    "organization": "PJSC MegaFon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.233.160.0/19",
+    "status": "russian"
+  },
+  "ip:77.233.192.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGASVYAZ-20061227",
+    "organization": "MEGASVYAZ LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ML423-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.233.192.0/20",
+    "status": "russian"
+  },
+  "ip:77.233.208.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGASVYAZ-20061227",
+    "organization": "MEGASVYAZ LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ML423-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.233.208.0/22",
+    "status": "russian"
+  },
+  "ip:77.233.216.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGASVYAZ-20061227",
+    "organization": "MEGASVYAZ LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ML423-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.233.216.0/21",
+    "status": "russian"
+  },
+  "ip:77.234.0.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20061229",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.234.0.0/19",
+    "status": "russian"
+  },
+  "ip:77.234.192.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-IFMO-20070110",
+    "organization": "ITMO University",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SSUO1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.234.192.0/19",
+    "status": "russian"
+  },
+  "ip:77.235.192.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-QUANTUM-20070122",
+    "organization": "Quantum CJSC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-QISP1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.235.192.0/19",
+    "status": "russian"
+  },
+  "ip:77.236.224.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070131",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.236.224.0/19",
+    "status": "russian"
+  },
+  "ip:77.236.32.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-VLANT-20070124",
+    "organization": "VLANT LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-VL341-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.236.32.0/19",
+    "status": "russian"
+  },
+  "ip:77.236.64.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "ru",
+    "network_name_hint": "RU-IMPULS-20070125",
+    "organization": "Ltd. \"SPA\"Impulse\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-IL85-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.236.64.0/19",
+    "status": "russian"
+  },
+  "ip:77.238.128.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-LLCINTERCON-20070215",
+    "organization": "LLC Intercon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LI109-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.238.128.0/19",
+    "status": "russian"
+  },
+  "ip:77.238.96.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-CIREX-20070215",
+    "organization": "Telecom-Birzha, LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TL254-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.238.96.0/21",
+    "status": "russian"
+  },
+  "ip:77.239.192.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MTU-20070312",
+    "organization": "MTS PJSC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ZM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.239.192.0/19",
+    "status": "russian"
+  },
+  "ip:77.240.144.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SOVINTEL-20070119",
+    "organization": "PJSC \"Vimpelcom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ES15-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.240.144.0/20",
+    "status": "russian"
+  },
+  "ip:77.240.160.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-CITYNET-20070117",
+    "organization": "Sibirskie Seti Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CNL7-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.240.160.0/20",
+    "status": "russian"
+  },
+  "ip:77.241.144.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MSULIR-20070208",
+    "organization": "Federal State Budgetary Educational Institution of Higher Education Lomonosov Moscow State University",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LMSU1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.241.144.0/20",
+    "status": "russian"
+  },
+  "ip:77.241.16.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "ru",
+    "network_name_hint": "RU-KURSKTELECOM-20070126",
+    "organization": "Limited liability company Kursktelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JSCK1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.241.16.0/20",
+    "status": "russian"
+  },
+  "ip:77.241.240.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-KVANT-TELECOM-20070216",
+    "organization": "JSC KVANT-TELEKOM",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CJSC21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.241.240.0/20",
+    "status": "russian"
+  },
+  "ip:77.241.32.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-200070130",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.241.32.0/20",
+    "status": "russian"
+  },
+  "ip:77.242.0.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/77.242.0.0/20",
+    "status": "unverified"
+  },
+  "ip:77.242.96.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RUSCOMP-20070228",
+    "organization": "\"Russian company\" LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JSCC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.242.96.0/20",
+    "status": "russian"
+  },
+  "ip:77.243.0.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SOVTEST-20070306",
+    "organization": "Sovtest-Internet Limited Liability Company",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SLC2-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.243.0.0/20",
+    "status": "russian"
+  },
+  "ip:77.243.240.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-CELLULAR-20070320",
+    "organization": "T2 Mobile LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-MCC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.243.240.0/20",
+    "status": "russian"
+  },
+  "ip:77.243.96.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/77.243.96.0/19",
+    "status": "unverified"
+  },
+  "ip:77.244.16.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070321",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.244.16.0/20",
+    "status": "russian"
+  },
+  "ip:77.244.160.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-CELLULAR-20070403",
+    "organization": "T2 Mobile LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-MCC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.244.160.0/20",
+    "status": "russian"
+  },
+  "ip:77.244.208.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SELECTEL-20070405",
+    "organization": "JSC Selectel",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL223-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.244.208.0/20",
+    "status": "russian"
+  },
+  "ip:77.244.64.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MAXNET-20070323",
+    "organization": "MAXnet Systems Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-MSL3-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.244.64.0/20",
+    "status": "russian"
+  },
+  "ip:77.245.112.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MTU-20070426",
+    "organization": "MTS PJSC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ZM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.245.112.0/20",
+    "status": "russian"
+  },
+  "ip:77.245.160.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070427",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.245.160.0/20",
+    "status": "russian"
+  },
+  "ip:77.245.192.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/77.245.192.0/19",
+    "status": "unverified"
+  },
+  "ip:77.246.144.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "ru",
+    "network_name_hint": "RU-E-PLANET-20070523",
+    "organization": "E-Planet Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-EL44-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.246.144.0/21",
+    "status": "russian"
+  },
+  "ip:77.246.156.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-WEBDC-20070523",
+    "organization": "JSC Datacenter",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JD76-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.246.156.0/22",
+    "status": "russian"
+  },
+  "ip:77.246.224.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TRUNKMOBILE-20070530",
+    "organization": "TrunkMobile JSC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TJ113-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.246.224.0/20",
+    "status": "russian"
+  },
+  "ip:77.246.248.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-CRELCOM-1-20070530",
+    "organization": "CRELCOM LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CJ2-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.246.248.0/21",
+    "status": "russian"
+  },
+  "ip:77.247.128.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TELECALL-20070605",
+    "organization": "Digit One LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TJ2-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.247.128.0/20",
+    "status": "russian"
+  },
+  "ip:77.247.160.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070605",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.247.160.0/20",
+    "status": "russian"
+  },
+  "ip:77.247.184.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-WEST-CALL-200706268",
+    "organization": "OOO WestCall Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-WL4-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.247.184.0/21",
+    "status": "russian"
+  },
+  "ip:77.247.208.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "ru",
+    "network_name_hint": "RU-SOVINTEL-20070702",
+    "organization": "PJSC \"Vimpelcom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ES15-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.247.208.0/21",
+    "status": "russian"
+  },
+  "ip:77.247.232.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SINFORM-20070703",
+    "organization": "JSC Svyazinform",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OS80-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.247.232.0/21",
+    "status": "russian"
+  },
+  "ip:77.247.240.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MSTN-20110810",
+    "organization": "MSTN CJSC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ML97-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/77.247.240.0/21",
+    "status": "russian"
+  },
   "ip:77.34.0.0/15": {
     "audit_version": 4,
     "checked_at": 1796652612,
@@ -27255,6 +28240,1457 @@
     "organization": "SPECKLESS ENTERPRISE LTD",
     "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SEL3-RIPE.json",
     "source": "https://rdap.db.ripe.net/ip/77.95.88.0/21",
+    "status": "russian"
+  },
+  "ip:78.106.0.0/15": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-CORBINA-20070606",
+    "organization": "PJSC \"Vimpelcom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CTAM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.106.0.0/15",
+    "status": "russian"
+  },
+  "ip:78.108.192.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SUNTEL-20070626",
+    "organization": "OOO Suntel",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OS214-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.108.192.0/20",
+    "status": "russian"
+  },
+  "ip:78.108.64.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.108.64.0/19",
+    "status": "unverified"
+  },
+  "ip:78.109.112.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGAFON-20070709",
+    "organization": "PJSC MegaFon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.109.112.0/20",
+    "status": "russian"
+  },
+  "ip:78.109.128.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070711",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.109.128.0/20",
+    "status": "russian"
+  },
+  "ip:78.109.32.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MTU-20070704",
+    "organization": "MTS PJSC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ZM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.109.32.0/20",
+    "status": "russian"
+  },
+  "ip:78.110.144.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-IRTELCOM-20070814",
+    "organization": "Limited Liability Company Irtelcom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LLCI3-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.110.144.0/20",
+    "status": "russian"
+  },
+  "ip:78.110.240.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SOVINTEL-20070822",
+    "organization": "PJSC \"Vimpelcom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ES15-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.110.240.0/20",
+    "status": "russian"
+  },
+  "ip:78.110.48.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-CITYTELECOM1-20070806",
+    "organization": "Citytelecom LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SO181-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.110.48.0/20",
+    "status": "russian"
+  },
+  "ip:78.111.144.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MTU-20070917",
+    "organization": "MTS PJSC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ZM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.111.144.0/20",
+    "status": "russian"
+  },
+  "ip:78.111.240.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20070928",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.111.240.0/20",
+    "status": "russian"
+  },
+  "ip:78.111.80.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SEVEREN-20070906",
+    "organization": "JSC \"Severen-Telecom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL18-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.111.80.0/22",
+    "status": "russian"
+  },
+  "ip:78.111.92.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SEVEREN-20070906",
+    "organization": "JSC \"Severen-Telecom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL18-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.111.92.0/22",
+    "status": "russian"
+  },
+  "ip:78.132.128.0/17": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20070605",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.132.128.0/17",
+    "status": "russian"
+  },
+  "ip:78.136.192.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070514",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.136.192.0/22",
+    "status": "russian"
+  },
+  "ip:78.136.208.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070514",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.136.208.0/20",
+    "status": "russian"
+  },
+  "ip:78.136.224.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070514",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.136.224.0/20",
+    "status": "russian"
+  },
+  "ip:78.136.240.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070514",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.136.240.0/21",
+    "status": "russian"
+  },
+  "ip:78.137.104.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-FUTURES-20120911",
+    "organization": "JSC \"Futures Telecom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JT1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.137.104.0/21",
+    "status": "russian"
+  },
+  "ip:78.138.128.0/18": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TATTELECOM-20070611",
+    "organization": "PJSC \"TATTELECOM\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OT4-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.138.128.0/18",
+    "status": "russian"
+  },
+  "ip:78.139.192.0/18": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070621",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.139.192.0/18",
+    "status": "russian"
+  },
+  "ip:78.139.64.0/18": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-KAMENSKTEL-20070615",
+    "organization": "Closed Joint Stock Company Radiotelephone",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CJSC9-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.139.64.0/18",
+    "status": "russian"
+  },
+  "ip:78.140.0.0/18": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TOMICA-20070626",
+    "organization": "Limited Company Information and Consulting Agency",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LCIA1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.140.0.0/18",
+    "status": "russian"
+  },
+  "ip:78.140.192.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SEVEREN-20070705",
+    "organization": "JSC \"Severen-Telecom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL18-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.140.192.0/20",
+    "status": "russian"
+  },
+  "ip:78.140.208.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SEVEREN-20070705",
+    "organization": "JSC \"Severen-Telecom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL18-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.140.208.0/21",
+    "status": "russian"
+  },
+  "ip:78.140.216.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SEVEREN-20070705",
+    "organization": "JSC \"Severen-Telecom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL18-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.140.216.0/22",
+    "status": "russian"
+  },
+  "ip:78.140.220.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "IPv4-allocation_Enterprise_Cloud_Ltd",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.140.220.0/23",
+    "status": "unverified"
+  },
+  "ip:78.140.222.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "IPv4-allocation_Enterprise_Cloud_Ltd",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.140.222.0/24",
+    "status": "unverified"
+  },
+  "ip:78.140.224.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SEVEREN-20070705",
+    "organization": "JSC \"Severen-Telecom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL18-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.140.224.0/21",
+    "status": "russian"
+  },
+  "ip:78.140.232.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SEVEREN-20070705",
+    "organization": "JSC \"Severen-Telecom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL18-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.140.232.0/22",
+    "status": "russian"
+  },
+  "ip:78.140.240.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-ITGLOBAL",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.140.240.0/22",
+    "status": "unverified"
+  },
+  "ip:78.140.248.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SEVEREN-20070705",
+    "organization": "JSC \"Severen-Telecom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL18-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.140.248.0/22",
+    "status": "russian"
+  },
+  "ip:78.142.220.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-KONSIST-OS-20181114",
+    "organization": "Konsist-OS, joint-stock company",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-KCJC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.142.220.0/22",
+    "status": "russian"
+  },
+  "ip:78.142.232.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-R-LINE-20181114",
+    "organization": "LTD \"Erline\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LA640-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.142.232.0/22",
+    "status": "russian"
+  },
+  "ip:78.153.0.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MTU-20070626",
+    "organization": "MTS PJSC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ZM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.153.0.0/19",
+    "status": "russian"
+  },
+  "ip:78.153.128.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-INTERLAN-20070705",
+    "organization": "LLC Company Interlan Communications",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LCIC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.153.128.0/23",
+    "status": "russian"
+  },
+  "ip:78.153.132.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-INTERLAN-20070705",
+    "organization": "LLC Company Interlan Communications",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LCIC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.153.132.0/22",
+    "status": "russian"
+  },
+  "ip:78.153.136.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "hosting-IT",
+    "organization": "Kubit DC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-KD127-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.153.136.0/24",
+    "status": "russian"
+  },
+  "ip:78.153.141.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "ARBAT-1",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.153.141.0/24",
+    "status": "unverified"
+  },
+  "ip:78.153.142.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-INTERLAN-20070705",
+    "organization": "LLC Company Interlan Communications",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LCIC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.153.142.0/23",
+    "status": "russian"
+  },
+  "ip:78.153.145.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "FITSERVER",
+    "organization": "LLC \"Internet Tehnologii\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LT104-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.153.145.0/24",
+    "status": "russian"
+  },
+  "ip:78.153.146.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "BBTel",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.153.146.0/24",
+    "status": "unverified"
+  },
+  "ip:78.153.148.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-INTERLAN-20070705",
+    "organization": "LLC Company Interlan Communications",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LCIC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.153.148.0/23",
+    "status": "russian"
+  },
+  "ip:78.153.152.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "INTERLAN-3POE-152",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.153.152.0/23",
+    "status": "unverified"
+  },
+  "ip:78.153.154.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "INETTECH",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.153.154.0/24",
+    "status": "unverified"
+  },
+  "ip:78.153.156.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "BBTel",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.153.156.0/22",
+    "status": "unverified"
+  },
+  "ip:78.155.160.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-BALTTELECOM-20070801",
+    "organization": "LLC Balttelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-FB13-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.155.160.0/19",
+    "status": "russian"
+  },
+  "ip:78.155.192.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.155.192.0/19",
+    "status": "unverified"
+  },
+  "ip:78.156.224.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20070822",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.156.224.0/19",
+    "status": "russian"
+  },
+  "ip:78.157.224.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "ru",
+    "network_name_hint": "RU-KAMTV-20070831",
+    "organization": "Tomkevich Andrey Vladimirovich Individual businessman",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TAVI1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.157.224.0/19",
+    "status": "russian"
+  },
+  "ip:78.158.192.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-CRELCOM-1-20070912",
+    "organization": "CRELCOM LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CJ2-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.158.192.0/19",
+    "status": "russian"
+  },
+  "ip:78.159.224.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-ATELPERM-NET-01",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.159.224.0/20",
+    "status": "unverified"
+  },
+  "ip:78.159.243.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-BeeLane-B2O-CDN-Video-pool-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.159.243.0/24",
+    "status": "unverified"
+  },
+  "ip:78.159.244.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-BeeLane-B2O-CDN-Video-pool-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.159.244.0/24",
+    "status": "unverified"
+  },
+  "ip:78.159.248.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-BeeLane-B2O-CDN-Video-pool-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.159.248.0/23",
+    "status": "unverified"
+  },
+  "ip:78.159.251.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-BeeLane-B2O-CDN-Video-pool-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.159.251.0/24",
+    "status": "unverified"
+  },
+  "ip:78.159.252.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-BeeLane-B2O-CDN-Video-pool-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.159.252.0/22",
+    "status": "unverified"
+  },
+  "ip:78.24.0.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-WEST-CALL-20070817",
+    "organization": "OOO WestCall Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-WL4-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.24.0.0/21",
+    "status": "russian"
+  },
+  "ip:78.24.100.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TIMER-20180618",
+    "organization": "Timer, LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TL491-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.24.100.0/22",
+    "status": "russian"
+  },
+  "ip:78.24.152.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-ALMAZTELECOM-20070906",
+    "organization": "SOTEL LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-AA50-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.24.152.0/21",
+    "status": "russian"
+  },
+  "ip:78.24.176.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.24.176.0/21",
+    "status": "unverified"
+  },
+  "ip:78.24.216.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-JSCIOT-20070913",
+    "organization": "JSC IOT",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JI50-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.24.216.0/21",
+    "status": "russian"
+  },
+  "ip:78.24.224.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SOVINTEL-20070914",
+    "organization": "PJSC \"Vimpelcom\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ES15-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.24.224.0/21",
+    "status": "russian"
+  },
+  "ip:78.24.24.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TELECALL-20070817",
+    "organization": "Digit One LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TJ2-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.24.24.0/21",
+    "status": "russian"
+  },
+  "ip:78.24.40.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "ru",
+    "network_name_hint": "RU-PRTNET-20070822",
+    "organization": "LTD Pokrovsky radiotelefon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LPR1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.24.40.0/21",
+    "status": "russian"
+  },
+  "ip:78.24.56.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGAFON-20070828",
+    "organization": "PJSC MegaFon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.24.56.0/21",
+    "status": "russian"
+  },
+  "ip:78.24.92.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-START2-20180618",
+    "organization": "Start2 LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL744-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.24.92.0/22",
+    "status": "russian"
+  },
+  "ip:78.25.128.0/18": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-KSTV-20070828",
+    "organization": "CJSC Kolomna-Sviaz TV",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JKT4-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.25.128.0/18",
+    "status": "russian"
+  },
+  "ip:78.25.64.0/18": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGAFON-20110830",
+    "organization": "PJSC MegaFon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.25.64.0/18",
+    "status": "russian"
+  },
+  "ip:78.29.0.0/17": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.29.0.0/17",
+    "status": "unverified"
+  },
+  "ip:78.31.0.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "TLS-NET",
+    "organization": "TELESET+ Ltd",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TI17-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.31.0.0/21",
+    "status": "russian"
+  },
+  "ip:78.31.16.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "NTC-NET",
+    "organization": "New Telecommunication Company Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-NTCL2-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.31.16.0/21",
+    "status": "russian"
+  },
+  "ip:78.31.160.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "Delta",
+    "organization": "DELTA LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-DL553-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.31.160.0/23",
+    "status": "russian"
+  },
+  "ip:78.31.177.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "PTKA1-NET",
+    "organization": "PE Tikhonov Konstantin Aleksandrovich",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-PTKA2-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.31.177.0/24",
+    "status": "russian"
+  },
+  "ip:78.31.178.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "ORG-GV72-RIPE",
+    "organization": "Gorshinev Vyacheslav",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-GV72-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.31.178.0/23",
+    "status": "russian"
+  },
+  "ip:78.31.210.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "Mospolytech",
+    "organization": "Moscow Polytechnic University",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-MPU1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.31.210.0/24",
+    "status": "russian"
+  },
+  "ip:78.31.216.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "SAKHA",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.31.216.0/21",
+    "status": "russian"
+  },
+  "ip:78.31.240.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGAFON",
+    "organization": "PJSC MegaFon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.31.240.0/21",
+    "status": "russian"
+  },
+  "ip:78.31.72.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20071101",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.31.72.0/21",
+    "status": "russian"
+  },
+  "ip:78.31.96.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "TVERLINE-NET",
+    "organization": "TverLine Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TL87-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.31.96.0/21",
+    "status": "russian"
+  },
+  "ip:78.36.0.0/15": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20070316",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.36.0.0/15",
+    "status": "russian"
+  },
+  "ip:78.40.116.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "SBCLOUD-LLC",
+    "organization": "SBCLOUD LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL787-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.40.116.0/24",
+    "status": "russian"
+  },
+  "ip:78.40.118.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-FIRSTDC-20180619",
+    "organization": "Perviy TSOD LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-PTL30-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.40.118.0/23",
+    "status": "russian"
+  },
+  "ip:78.40.184.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20070719",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.40.184.0/21",
+    "status": "russian"
+  },
+  "ip:78.40.217.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "TW-Cloud",
+    "organization": "JSC \"TIMEWEB\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TL188-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.40.217.0/24",
+    "status": "russian"
+  },
+  "ip:78.40.218.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TIMEWEB2-20070724",
+    "organization": "JSC \"TIMEWEB\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TL188-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.40.218.0/23",
+    "status": "russian"
+  },
+  "ip:78.40.220.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.40.220.0/22",
+    "status": "unverified"
+  },
+  "ip:78.40.24.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TELECONTACT-20070710",
+    "organization": "Limited Company Telecontact",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-LCT1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.40.24.0/21",
+    "status": "russian"
+  },
+  "ip:78.40.80.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MTU-20070712",
+    "organization": "MTS PJSC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ZM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.40.80.0/21",
+    "status": "russian"
+  },
+  "ip:78.41.104.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-NGENIX-20070809",
+    "organization": "OOO \"Sovremennye setevye tekhnologii\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CCT1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.41.104.0/23",
+    "status": "russian"
+  },
+  "ip:78.41.106.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "NGENIX-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.41.106.0/24",
+    "status": "unverified"
+  },
+  "ip:78.41.108.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "NGENIX-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/78.41.108.0/24",
+    "status": "unverified"
+  },
+  "ip:78.41.110.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-NGENIX-20070809",
+    "organization": "OOO \"Sovremennye setevye tekhnologii\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CCT1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.41.110.0/23",
+    "status": "russian"
+  },
+  "ip:78.41.142.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20240112",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.41.142.0/24",
+    "status": "russian"
+  },
+  "ip:78.41.176.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RECOM-20070815",
+    "organization": "Recom LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RL29-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.41.176.0/21",
+    "status": "russian"
+  },
+  "ip:78.41.192.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-FINAM-A0-20070816",
+    "organization": "Joint Stock Company Investment Company FINAM",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JSCI4-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.41.192.0/21",
+    "status": "russian"
+  },
+  "ip:78.41.32.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-AGARKOVM-20070730",
+    "organization": "Agarkov Mikhail",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-AM431-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.41.32.0/21",
+    "status": "russian"
+  },
+  "ip:78.41.88.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-REGIONALIT-20070808",
+    "organization": "Regional Information Technologies Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA147-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.41.88.0/21",
+    "status": "russian"
+  },
+  "ip:78.41.96.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGAFON-20070808",
+    "organization": "PJSC MegaFon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.41.96.0/21",
+    "status": "russian"
+  },
+  "ip:78.81.0.0/16": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20070327",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.81.0.0/16",
+    "status": "russian"
+  },
+  "ip:78.85.0.0/16": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20070419",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/78.85.0.0/16",
+    "status": "russian"
+  },
+  "ip:79.104.0.0/15": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/79.104.0.0/15",
+    "status": "unverified"
+  },
+  "ip:79.110.188.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "I-MEDIA",
+    "organization": "I-MEDIA LTD",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-IL521-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.110.188.0/22",
+    "status": "russian"
+  },
+  "ip:79.110.226.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-PRIAN-20210923",
+    "organization": "PRIAN LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-PL502-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.110.226.0/24",
+    "status": "russian"
+  },
+  "ip:79.110.240.0/20": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "ERLANG-NET",
+    "organization": "Erlang company Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-ECL10-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.110.240.0/20",
+    "status": "russian"
+  },
+  "ip:79.111.0.0/16": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGAFON-20080215",
+    "organization": "PJSC MegaFon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.111.0.0/16",
+    "status": "russian"
+  },
+  "ip:79.120.0.0/17": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGAFON-20070705",
+    "organization": "PJSC MegaFon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.120.0.0/17",
+    "status": "russian"
+  },
+  "ip:79.122.128.0/17": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20070726",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.122.128.0/17",
+    "status": "russian"
+  },
+  "ip:79.126.0.0/17": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20070906",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.126.0.0/17",
+    "status": "russian"
+  },
+  "ip:79.132.96.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TRANSTELECOM-20070927",
+    "organization": "Joint Stock Company TransTeleCom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CJSC19-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.132.96.0/19",
+    "status": "russian"
+  },
+  "ip:79.133.127.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-EDGECENTER-20071010",
+    "organization": "EdgeCenter LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-GRL12-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.133.127.0/24",
+    "status": "russian"
+  },
+  "ip:79.133.128.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20071012",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.133.128.0/19",
+    "status": "russian"
+  },
+  "ip:79.133.160.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "ru",
+    "network_name_hint": "RU-SOTLINE-20071012",
+    "organization": "SOT LINE Limited Company",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SLLC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.133.160.0/21",
+    "status": "russian"
+  },
+  "ip:79.133.172.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "ru",
+    "network_name_hint": "RU-SOTLINE-20071012",
+    "organization": "SOT LINE Limited Company",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SLLC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.133.172.0/22",
+    "status": "russian"
+  },
+  "ip:79.133.181.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "ADMINVPS",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/79.133.181.0/24",
+    "status": "unverified"
+  },
+  "ip:79.133.182.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-ADMINVPS-20071012",
+    "organization": "AdminVPS OOO",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-AL501-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.133.182.0/23",
+    "status": "russian"
+  },
+  "ip:79.133.64.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "ru",
+    "network_name_hint": "RU-RTK-20071008",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.133.64.0/19",
+    "status": "russian"
+  },
+  "ip:79.134.0.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TRANSTELECOM-20071017",
+    "organization": "Joint Stock Company TransTeleCom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CJSC19-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.134.0.0/19",
+    "status": "russian"
+  },
+  "ip:79.134.192.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_name_hint": "RIPE-NCC-MANAGED-ADDRESS-BLOCK",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/79.134.192.0/19",
+    "status": "unverified"
+  },
+  "ip:79.134.64.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TELECALL-20071019",
+    "organization": "Digit One LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TJ2-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.134.64.0/19",
+    "status": "russian"
+  },
+  "ip:79.135.64.0/19": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20071030",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.135.64.0/19",
+    "status": "russian"
+  },
+  "ip:79.98.136.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TNC-20071102",
+    "organization": "Technology & Networks LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-TNC1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.98.136.0/21",
+    "status": "russian"
+  },
+  "ip:79.98.184.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-SELECTEL-20180619",
+    "organization": "JSC Selectel",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-SL223-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.98.184.0/22",
+    "status": "russian"
+  },
+  "ip:79.98.200.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TRANSSV-20071108",
+    "organization": "Transvyaz-N LLC",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JCT6-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.98.200.0/21",
+    "status": "russian"
+  },
+  "ip:79.98.208.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RAID-20071108",
+    "organization": "JSC \"ER-Telecom Holding\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-RA21-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.98.208.0/21",
+    "status": "russian"
+  },
+  "ip:79.98.248.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-RTK-20110117",
+    "organization": "PJSC Rostelecom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-JR8-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.98.248.0/21",
+    "status": "russian"
+  },
+  "ip:79.98.8.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-COMPLETEL-20071022",
+    "organization": "Modern Solutions LTD",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CA889-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.98.8.0/21",
+    "status": "russian"
+  },
+  "ip:79.98.88.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MEGAFON-20071030",
+    "organization": "PJSC MegaFon",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-OM1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.98.88.0/21",
+    "status": "russian"
+  },
+  "ip:79.99.104.0/22": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "SEVEREN-B2B-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/79.99.104.0/22",
+    "status": "unverified"
+  },
+  "ip:79.99.108.0/24": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "SEVEREN-B2B-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/79.99.108.0/24",
+    "status": "unverified"
+  },
+  "ip:79.99.110.0/23": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": null,
+    "network_country_hint": "RU",
+    "network_name_hint": "SEVEREN-B2B-NET",
+    "organization": null,
+    "source": "https://rdap.db.ripe.net/ip/79.99.110.0/23",
+    "status": "unverified"
+  },
+  "ip:79.99.16.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-COMCOR-20071115",
+    "organization": "JSC Comcor",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CA35-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.99.16.0/21",
+    "status": "russian"
+  },
+  "ip:79.99.216.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-CITYNET-20071203",
+    "organization": "Sibirskie Seti Ltd.",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CNL7-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.99.216.0/21",
+    "status": "russian"
+  },
+  "ip:79.99.240.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-TRANSTELECOM-20071204",
+    "organization": "Joint Stock Company TransTeleCom",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CJSC19-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.99.240.0/21",
+    "status": "russian"
+  },
+  "ip:79.99.48.0/21": {
+    "audit_version": 4,
+    "checked_at": 1797278352,
+    "country": "RU",
+    "network_country_hint": "RU",
+    "network_name_hint": "RU-MAXIMA-20071116",
+    "organization": "Ltd \"Maxima\"",
+    "owner_source": "https://rest.db.ripe.net/ripe/organisation/ORG-CTN1-RIPE.json",
+    "source": "https://rdap.db.ripe.net/ip/79.99.48.0/21",
     "status": "russian"
   },
   "ip:8.209.0.0/19": {
