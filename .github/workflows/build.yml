@@ -47,20 +47,6 @@ jobs:
         if: env.REFRESH != 'true'
         run: python3 scripts/update_geoip.py --check
 
-      - name: Generate verified replacement files for the PR
-        if: failure() && github.event_name == 'pull_request' && github.head_ref == 'confirmed-geoip-exceptions'
-        run: |
-          python3 scripts/update_geoip.py
-          python3 scripts/update_geoip.py --check
-          python3 - <<'PY'
-          import base64
-          from pathlib import Path
-          for name in ("geoip/ru.json", "geoip/ru.srs", "geosite/ru.srs"):
-              data = base64.b64encode(Path(name).read_bytes()).decode("ascii")
-              for i in range(0, len(data), 2000):
-                  print(f"RU_REFRESH_DATA:{name}:{i // 2000}:{data[i:i+2000]}")
-          PY
-
       - name: Audit registration data
         if: env.REFRESH == 'true'
         run: python3 scripts/audit_ownership.py --max-domains 50 --max-ips 200 --delay 0.2
