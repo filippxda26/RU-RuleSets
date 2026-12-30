@@ -35,6 +35,45 @@ class IntervalTests(unittest.TestCase):
             policy.check_date("NRO", date(2026, 11, 30), date(2026, 12, 5), 3)
 
 
+class ConfirmedExceptionTests(unittest.TestCase):
+    def test_confirmed_range_is_added_but_denials_take_precedence(self):
+        net = policy.network("93.171.80.0/20")
+        denied = policy.interval(policy.network("93.171.84.0/24"))
+        ranges = policy.apply_confirmed_exceptions([], [net], [denied], 4)
+        self.assertEqual(list(policy.cidrs(4, ranges)), [
+            policy.network("93.171.80.0/22"),
+            policy.network("93.171.85.0/24"),
+            policy.network("93.171.86.0/23"),
+            policy.network("93.171.88.0/21"),
+        ])
+        self.assertEqual(policy.apply_confirmed_exceptions([], [net], [], 6), [])
+
+    def test_exception_requires_reviewed_evidence(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "geoip").mkdir()
+            path = root / "geoip/confirmed-exceptions.json"
+            evidence = {
+                "country": "RU", "organization": "Example ISP", "asn": 41575,
+                "reviewed_on": "2026-12-30", "reason": "Registry and routing review",
+                "sources": ["https://example.com/registry", "https://example.org/bgp"],
+            }
+            def write(record):
+                path.write_text(json.dumps({"93.171.80.0/20": record}), encoding="utf-8")
+            today = date(2026, 12, 30)
+            write(evidence)
+            self.assertEqual(updater.confirmed_exceptions(root, today),
+                             [policy.network("93.171.80.0/20")])
+            for changes in ({"country": "CZ"}, {"reviewed_on": "2026-12-31"},
+                            {"sources": ["https://example.com/a", "https://example.com/b"]},
+                            {"sources": ["http://example.com/a", "https://example.org/b"]},
+                            {"reason": ""}, {"asn": True}):
+                with self.subTest(changes=changes):
+                    write({**evidence, **changes})
+                    with self.assertRaises(ValueError):
+                        updater.confirmed_exceptions(root, today)
+
+
 class RuleValidationTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()

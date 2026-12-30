@@ -1,0 +1,14 @@
+{
+  "93.171.80.0/20": {
+    "country": "RU",
+    "organization": "Intercity Ltd.",
+    "asn": 41575,
+    "reviewed_on": "2026-12-30",
+    "reason": "Registered INTERCITY-NET prefix operated and originated by the Russian provider; manually reviewed registry and BGP evidence despite the automated country intersection omitting it.",
+    "sources": [
+      "https://wbdt.ru/93.171.80.0/20",
+      "https://bgp.tools/as/41575",
+      "https://www.ip2location.com/as41575"
+    ]
+  }
+}

@@ -10,6 +10,8 @@ import sys
 import tempfile
 import zipfile
 from bisect import bisect_right
+from datetime import date
+from urllib.parse import urlsplit
 from pathlib import Path
 
 from audit_ownership import AUDIT_SCHEMA_VERSION
@@ -50,6 +52,43 @@ def exclusions(root):
     # Preserve the existing restriction on this /14. The /22 still needs all sources.
     denied.extend(network("85.172.0.0/14").address_exclude(network("85.175.96.0/22")))
     return denied
+
+
+def confirmed_exceptions(root, today):
+    path = root / "geoip/confirmed-exceptions.json"
+    records = read_json(path)
+    if not isinstance(records, dict):
+        raise ValueError(f"{path}: expected a mapping of CIDRs to reviewed evidence")
+    approved = []
+    fields = {"country", "organization", "asn", "reviewed_on", "reason", "sources"}
+    for prefix, record in records.items():
+        net = network(prefix)
+        if str(net) != prefix:
+            raise ValueError(f"{path}: noncanonical exception {prefix}")
+        if (not isinstance(record, dict) or set(record) != fields
+                or record["country"] != "RU"
+                or type(record["asn"]) is not int or not 1 <= record["asn"] <= 4294967295
+                or any(not isinstance(record[key], str) or not record[key].strip()
+                       for key in ("organization", "reason", "reviewed_on"))):
+            raise ValueError(f"{path}: incomplete Russian evidence for {prefix}")
+        reviewed = date.fromisoformat(record["reviewed_on"])
+        if reviewed.isoformat() != record["reviewed_on"] or reviewed > today:
+            raise ValueError(f"{path}: invalid review date for {prefix}")
+        sources = record["sources"]
+        if not isinstance(sources, list) or len(sources) < 2:
+            raise ValueError(f"{path}: at least two evidence sources required for {prefix}")
+        hosts = set()
+        for source in sources:
+            if not isinstance(source, str):
+                raise ValueError(f"{path}: invalid evidence URL for {prefix}")
+            url = urlsplit(source)
+            if url.scheme != "https" or not url.hostname or url.username or url.password:
+                raise ValueError(f"{path}: invalid evidence URL for {prefix}")
+            hosts.add(url.hostname.lower().removeprefix("www."))
+        if len(hosts) < 2:
+            raise ValueError(f"{path}: independent evidence hosts required for {prefix}")
+        approved.append(net)
+    return approved
 
 
 def strings(value, label):
@@ -191,7 +230,7 @@ def run(root, sing_box, sources_dir=None, check=False, dry_run=False):
         if sources_dir is None:
             sources_dir = temp
             download_sources(sources_dir, today)
-        policy = load_policy(sources_dir, exclusions(root), today)
+        policy = load_policy(sources_dir, exclusions(root), today, confirmed_exceptions(root, today))
         geoip = root / "geoip/ru.json"
         geosite = root / "geosite/ru.json"
         staged_geoip = temp / "geoip.json"
