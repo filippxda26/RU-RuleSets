@@ -223,7 +223,13 @@ def read_iana(lines, version):
     return [interval(n) for n in blocks]
 
 
-def load_policy(directory, exclusions, today):
+def apply_confirmed_exceptions(agreed, approved, denied, version):
+    """Union reviewed Russian ranges, then apply all hard exclusions."""
+    confirmed = [interval(net) for net in approved if net.version == version]
+    return list(subtract(merge([*agreed, *confirmed]), merge(denied)))
+
+
+def load_policy(directory, exclusions, today, approved=()):
     dbip_file = next((directory / f"dbip-country-lite-{month}.csv.gz"
                       for month in dbip_months(today)
                       if (directory / f"dbip-country-lite-{month}.csv.gz").is_file()), None)
@@ -255,7 +261,7 @@ def load_policy(directory, exclusions, today):
         else:
             # Only IPv6 global unicast space currently allocated by IANA.
             denied.extend(interval(network(n)) for n in ("::/3", "4000::/2", "8000::/1"))
-        policy[version] = list(subtract(agreed, merge(denied)))
+        policy[version] = apply_confirmed_exceptions(agreed, approved, denied, version)
         if not policy[version]:
             raise ValueError(f"No confirmed IPv{version} addresses after intersection")
     if len(ip2loc_dates) != 1:
